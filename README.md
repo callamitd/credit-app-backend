@@ -48,6 +48,18 @@ The backend API for the **Credit Guard** mobile application. This RESTful servic
       npm start
       ```
 
+## 🧪 Testing
+
+This project uses **Jest** and **Supertest** for unit and integration testing.
+
+To run the tests:
+
+```bash
+npm test
+```
+
+This will execute all unit tests for models and integration tests for API routes using an in-memory MongoDB instance.
+
 ## 🔗 API Endpoints
 
 ### Authentication
